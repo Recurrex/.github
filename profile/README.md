@@ -13,7 +13,6 @@ Recurrex is a dynamic collective of innovators, engineers, and creators. We are 
 
 ### 👥 The Collective :
 * **Aritraa Chakraborty **
-* **Debarghya Bose **
 * **Prithwish Chakraborty **
 * **Arghyadeep Roy **
 
