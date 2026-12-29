@@ -97,10 +97,6 @@ We are constantly experimenting, building, and refining ideas.
 <td>🏅 <b>Synapse (KGEC) 2026</b></td>
 <td align="center"><b>Top 50</b></td>
 </tr>
-<tr>
-<td>🤖 <b>IIT Kharagpur Robotics Workshop</b></td>
-<td align="center">Certified in Robotics</td>
-</tr>
 </tbody>
 </table>
 
